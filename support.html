@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WORLD MOOD — Support</title>
+<meta name="description" content="Help for the WORLD MOOD app: how to tap, the live map, the ranking and answers to common questions.">
+<link rel="icon" type="image/png" href="icon.png">
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+--bg:#f2f2f7;
+--card:#ffffff;
+--text:#1c1c1e;
+--secondary:#636366;
+--blue:#125791;
+--line:#e5e5ea;
+--red:#c62828;
+--green:#147d45;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+font-size:17px;
+line-height:1.55;
+}
+
+.container{
+max-width:760px;
+margin:auto;
+padding:20px 16px 50px;
+}
+
+header{
+text-align:center;
+padding:20px 0 5px;
+}
+
+.logo{
+width:90px;
+height:90px;
+margin:auto;
+}
+
+.logo img{
+display:block;
+width:90px;
+height:90px;
+border-radius:22px;
+object-fit:cover;
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.fallback{
+display:none;
+width:90px;
+height:90px;
+align-items:center;
+justify-content:center;
+background:linear-gradient(#ef4b36 50%,#16a586 50%);
+color:white;
+font-size:28px;
+font-weight:700;
+border-radius:22px;
+}
+
+h1{
+font-size:32px;
+margin:15px 0 5px;
+letter-spacing:-.7px;
+}
+
+h2{
+font-size:22px;
+line-height:1.3;
+margin:0 0 14px;
+letter-spacing:-.4px;
+}
+
+p{
+margin:8px 0 14px;
+}
+
+p:last-child{
+margin-bottom:0;
+}
+
+.card{
+background:var(--card);
+border-radius:20px;
+padding:24px;
+margin:16px 0;
+}
+
+.lang{
+display:flex;
+justify-content:center;
+gap:4px;
+margin:15px auto;
+background:var(--line);
+padding:4px;
+border-radius:12px;
+width:fit-content;
+}
+
+.lang button{
+padding:7px 24px;
+border:none;
+background:transparent;
+color:var(--text);
+font-size:15px;
+border-radius:9px;
+cursor:pointer;
+}
+
+.lang button.active{
+background:var(--card);
+box-shadow:0 1px 4px #0002;
+}
+
+.step{
+display:flex;
+align-items:flex-start;
+gap:14px;
+padding:15px 0;
+border-bottom:1px solid var(--line);
+}
+
+.step:last-of-type{
+border:none;
+}
+
+.number{
+display:flex;
+align-items:center;
+justify-content:center;
+background:#125791;
+color:white;
+font-weight:600;
+font-size:15px;
+width:30px;
+height:30px;
+border-radius:50%;
+flex-shrink:0;
+}
+
+.step strong{
+display:block;
+margin-bottom:4px;
+}
+
+.row{
+padding:12px 0;
+border-bottom:1px solid var(--line);
+}
+
+.row:last-child{
+border:none;
+}
+
+.row strong{
+display:block;
+margin-bottom:3px;
+}
+
+.time{
+background:rgba(18,87,145,.10);
+border-radius:15px;
+padding:18px;
+margin-top:16px;
+text-align:center;
+}
+
+.time strong{
+display:block;
+font-size:26px;
+color:var(--blue);
+margin-bottom:4px;
+}
+
+.warning{
+border-left:4px solid var(--red);
+}
+
+.warning h2{
+color:var(--red);
+}
+
+.safe{
+border-left:4px solid var(--green);
+}
+
+.safe h2{
+color:var(--green);
+}
+
+.secondary{
+color:var(--secondary);
+font-size:14px;
+}
+
+.center{
+text-align:center;
+}
+
+a{
+color:var(--blue);
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+.contact{
+display:inline-block;
+background:#125791;
+color:white;
+padding:12px 24px;
+border-radius:13px;
+font-weight:600;
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+font-size:14px;
+color:var(--secondary);
+padding:15px;
+}
+
+[hidden]{
+display:none!important;
+}
+
+@media(max-width:500px){
+.card{padding:18px}
+body{font-size:16px}
+h1{font-size:28px}
+h2{font-size:21px}
+}
+
+@media(prefers-color-scheme:dark){
+:root{
+--bg:#000000;
+--card:#1c1c1e;
+--text:#f2f2f7;
+--secondary:#aeaeb2;
+--blue:#64adff;
+--line:#38383a;
+--red:#ff6961;
+--green:#30d158;
+}
+}
+ul{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:8px}
+.lang button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.moods{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.mood{border-radius:15px;padding:16px;color:#fff}
+.mood strong{display:block;font-size:19px;margin-bottom:4px}
+.mood.red{background:#c7341f}
+.mood.green{background:#0d7a62}
+@media(max-width:420px){.moods{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+<div class="logo">
+<img src="./icon.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+<span class="fallback">WM</span>
+</div>
+<h1>WORLD MOOD</h1>
+<div class="lang" role="group" aria-label="Language / Язык">
+<button id="btn-en" type="button" onclick="setLang('en')">English</button>
+<button id="btn-ru" type="button" onclick="setLang('ru')">Русский</button>
+</div>
+</header>
+
+<!-- ENGLISH VERSION -->
+<main id="en" lang="en">
+<section class="card">
+<h2>How does your country feel right now?</h2>
+<p>WORLD MOOD is a simple way to say how you feel about life in your country at this very moment, and to see how the rest of the world feels.</p>
+<p>There is no registration and there are no forms. Just two buttons.</p>
+<div class="moods">
+<div class="mood red"><strong>Not satisfied</strong>Things are bad, something is wrong? Tap red.</div>
+<div class="mood green"><strong>Satisfied</strong>Everything is fine, you are in a good mood? Tap green.</div>
+</div>
+<p><strong>Tap as many times as you like.</strong> The stronger the feeling, the more you tap.</p>
+</section>
+<section class="card">
+<h2>How to use it</h2>
+<div class="step">
+<span class="number">1</span>
+<div>
+<strong>Download the app</strong>
+WORLD MOOD works on iPhone and iPad with iOS 17 or later.
+</div>
+</div>
+<div class="step">
+<span class="number">2</span>
+<div>
+<strong>Set your country</strong>
+Let the app detect it from your approximate location, or choose it from the list. <strong>This is done only once: the country cannot be changed later.</strong>
+</div>
+</div>
+<div class="step">
+<span class="number">3</span>
+<div>
+<strong>Tap whenever you want</strong>
+Once a day or a hundred times in a row. Come back when your mood changes.
+</div>
+</div>
+</section>
+<section class="card">
+<h2>What is in the app</h2>
+<div class="row">
+<strong>Tap</strong>
+The red and green buttons. Words fly up like a fan from every tap.
+</div>
+<div class="row">
+<strong>Map</strong>
+The whole world in colour. Red means more red taps, green means more green ones, yellow means an even split, light grey means no taps yet. Tap a country to see its figures and how they changed over 24 hours, 7 days, 30 days or all time.
+</div>
+<div class="row">
+<strong>Ranking</strong>
+Compare countries: the most red, the most green, the strongest feelings, the most participants, the most active in 24 hours, and those changing fastest.
+</div>
+</section>
+<section class="card">
+<h2>The map is live</h2>
+<p>Your taps reach the map within moments. On <a href="https://worldmood.uk">worldmood.uk</a> you can watch new taps rise from countries all over the world. The site is open to everyone, even without the app.</p>
+<p class="secondary">WORLD MOOD shows the mood of people who use the app. It is not a representative survey.</p>
+</section>
+<section class="card safe">
+<h2>Private by design</h2>
+<p>No account, name, email or phone number. No ads, no analytics services and no tracking. Everyone sees only the totals for each country, never who tapped.</p>
+<p>To count taps correctly, the app uses a random number instead of your identity. The <a href="privacy-policy.html?lang=en">Privacy Policy</a> explains exactly what is stored.</p>
+</section>
+<section class="card">
+<h2>Questions and answers</h2>
+<div class="row">
+<strong>Can I change my country?</strong>
+No. It is chosen once, and reinstalling the app does not reset it. Please check it before you confirm.
+</div>
+<div class="row">
+<strong>The app did not detect my country</strong>
+Choose it from the list. If you want detection to work, allow location for WORLD MOOD in the iPhone settings.
+</div>
+<div class="row">
+<strong>Is there a limit on taps?</strong>
+No. If you tap very fast, some taps may reach the map a little later, but they are not lost.
+</div>
+<div class="row">
+<strong>What if I am offline?</strong>
+Keep tapping. The app saves your taps and sends them when the connection is back.
+</div>
+<div class="row">
+<strong>Why is a country grey?</strong>
+Nobody has tapped there yet in the chosen period.
+</div>
+<div class="row">
+<strong>How do I change the language?</strong>
+The app follows the language of your device and supports 42 languages.
+</div>
+</section>
+<section class="card">
+<h2>What is next</h2>
+<p>This is the first version of WORLD MOOD. We will add to it as needed.</p>
+<p>We also plan one big worldwide chat on the website. It is not available yet.</p>
+</section>
+<section class="card center">
+<h2>Support</h2>
+<p>Found a problem or have an idea? Write to us.</p>
+<a class="contact" href="mailto:EMAIL_HERE">Contact the Developer</a>
+<p class="secondary">EMAIL_HERE</p>
+</section>
+<footer>
+<a href="privacy-policy.html?lang=en">Privacy Policy</a>
+<p>© 2026 WORLD MOOD</p>
+</footer>
+</main>
+
+<!-- РУССКАЯ ВЕРСИЯ -->
+<main id="ru" lang="ru" hidden>
+<section class="card">
+<h2>Как чувствует себя ваша страна прямо сейчас?</h2>
+<p>WORLD MOOD — простой способ сказать, как вы ощущаете жизнь в своей стране именно в этот момент, и увидеть, что чувствует остальной мир.</p>
+<p>Без регистрации и анкет. Только две кнопки.</p>
+<div class="moods">
+<div class="mood red"><strong>Не устраивает</strong>Сейчас плохо, что-то не так? Тапайте красную.</div>
+<div class="mood green"><strong>Устраивает</strong>Всё отлично и хорошее настроение? Тапайте зелёную.</div>
+</div>
+<p><strong>Тапать можно сколько угодно раз.</strong> Чем сильнее эмоция, тем больше тапов.</p>
+</section>
+<section class="card">
+<h2>Как пользоваться</h2>
+<div class="step">
+<span class="number">1</span>
+<div>
+<strong>Скачайте приложение</strong>
+WORLD MOOD работает на iPhone и iPad с iOS 17 и новее.
+</div>
+</div>
+<div class="step">
+<span class="number">2</span>
+<div>
+<strong>Укажите страну</strong>
+Приложение определит её по примерной геопозиции, или выберите её из списка. <strong>Это делается один раз: изменить страну потом нельзя.</strong>
+</div>
+</div>
+<div class="step">
+<span class="number">3</span>
+<div>
+<strong>Тапайте, когда посчитаете нужным</strong>
+Хоть раз в день, хоть сто раз подряд. Возвращайтесь, когда настроение изменится.
+</div>
+</div>
+</section>
+<section class="card">
+<h2>Что есть в приложении</h2>
+<div class="row">
+<strong>Голос</strong>
+Красная и зелёная кнопки. От каждого тапа веером взлетают слова.
+</div>
+<div class="row">
+<strong>Карта</strong>
+Весь мир в цвете. Красный — больше красных тапов, зелёный — больше зелёных, жёлтый — поровну, светло-серый — тапов ещё нет. Нажмите на страну, чтобы увидеть её данные и как они менялись за 24 часа, 7 дней, 30 дней или всё время.
+</div>
+<div class="row">
+<strong>Рейтинг</strong>
+Сравнение стран: самые красные, самые зелёные, самые сильные эмоции, больше всего участников, самые активные за 24 часа и те, где настроение меняется быстрее всего.
+</div>
+</section>
+<section class="card">
+<h2>Карта в реальном времени</h2>
+<p>Ваши тапы попадают на карту почти сразу. На сайте <a href="https://worldmood.uk">worldmood.uk</a> видно, как новые тапы поднимаются над странами по всему миру. Сайт открыт для всех, даже без приложения.</p>
+<p class="secondary">WORLD MOOD показывает настроение тех, кто пользуется приложением. Это не репрезентативный опрос.</p>
+</section>
+<section class="card safe">
+<h2>Приватность</h2>
+<p>Без аккаунта, имени, почты и телефона. Без рекламы, сервисов аналитики и слежки. Все видят только итоги по странам и никогда не видят, кто именно тапал.</p>
+<p>Чтобы правильно считать тапы, приложение использует случайный номер вместо вашей личности. Что именно хранится, написано в <a href="privacy-policy.html?lang=ru">Политике конфиденциальности</a>.</p>
+</section>
+<section class="card">
+<h2>Вопросы и ответы</h2>
+<div class="row">
+<strong>Можно ли сменить страну?</strong>
+Нет. Она выбирается один раз, и переустановка приложения её не сбрасывает. Проверьте страну перед подтверждением.
+</div>
+<div class="row">
+<strong>Приложение не определило страну</strong>
+Выберите её из списка. Чтобы определение работало, разрешите WORLD MOOD доступ к геопозиции в настройках iPhone.
+</div>
+<div class="row">
+<strong>Есть ли ограничение на число тапов?</strong>
+Нет. Если тапать очень быстро, часть тапов может появиться на карте чуть позже, но они не потеряются.
+</div>
+<div class="row">
+<strong>Что делать без интернета?</strong>
+Продолжайте тапать. Приложение сохранит тапы и отправит их, когда связь появится.
+</div>
+<div class="row">
+<strong>Почему страна серая?</strong>
+За выбранный период там ещё никто не тапал.
+</div>
+<div class="row">
+<strong>Как сменить язык?</strong>
+Приложение использует язык устройства и поддерживает 42 языка.
+</div>
+</section>
+<section class="card">
+<h2>Что дальше</h2>
+<p>Это первая версия WORLD MOOD. Она будет дополняться по мере необходимости.</p>
+<p>Ещё мы планируем один большой общий всемирный чат на сайте. Пока его нет.</p>
+</section>
+<section class="card center">
+<h2>Поддержка</h2>
+<p>Нашли ошибку или есть идея? Напишите нам.</p>
+<a class="contact" href="mailto:EMAIL_HERE">Связаться с разработчиком</a>
+<p class="secondary">EMAIL_HERE</p>
+</section>
+<footer>
+<a href="privacy-policy.html?lang=ru">Политика конфиденциальности</a>
+<p>© 2026 WORLD MOOD</p>
+</footer>
+</main>
+
+</div>
+
+<script>
+const titles={en:"WORLD MOOD — Support",ru:"WORLD MOOD — Поддержка"};
+function setLang(lang){
+    if(lang!=="ru")lang="en";
+    document.documentElement.lang=lang;
+    document.title=titles[lang];
+    for(const l of ["en","ru"]){
+        document.getElementById(l).hidden=l!==lang;
+        const b=document.getElementById("btn-"+l);
+        b.classList.toggle("active",l===lang);
+        b.setAttribute("aria-pressed",l===lang);
+    }
+}
+const selected=new URLSearchParams(location.search).get("lang");
+setLang(selected||(navigator.language.startsWith("ru")?"ru":"en"));
+</script>
+
+</body>
+</html>

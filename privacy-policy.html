@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WORLD MOOD — Privacy Policy</title>
+<meta name="description" content="What the WORLD MOOD app and website collect, what they store and what they never receive.">
+<link rel="icon" type="image/png" href="icon.png">
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+--bg:#f2f2f7;
+--card:#ffffff;
+--text:#1c1c1e;
+--secondary:#636366;
+--blue:#125791;
+--line:#e5e5ea;
+--red:#c62828;
+--green:#147d45;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+font-size:17px;
+line-height:1.55;
+}
+
+.container{
+max-width:760px;
+margin:auto;
+padding:20px 16px 50px;
+}
+
+header{
+text-align:center;
+padding:20px 0 5px;
+}
+
+.logo{
+width:90px;
+height:90px;
+margin:auto;
+}
+
+.logo img{
+display:block;
+width:90px;
+height:90px;
+border-radius:22px;
+object-fit:cover;
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.fallback{
+display:none;
+width:90px;
+height:90px;
+align-items:center;
+justify-content:center;
+background:linear-gradient(#ef4b36 50%,#16a586 50%);
+color:white;
+font-size:28px;
+font-weight:700;
+border-radius:22px;
+}
+
+h1{
+font-size:32px;
+margin:15px 0 5px;
+letter-spacing:-.7px;
+}
+
+h2{
+font-size:22px;
+line-height:1.3;
+margin:0 0 14px;
+letter-spacing:-.4px;
+}
+
+p{
+margin:8px 0 14px;
+}
+
+p:last-child{
+margin-bottom:0;
+}
+
+.card{
+background:var(--card);
+border-radius:20px;
+padding:24px;
+margin:16px 0;
+}
+
+.lang{
+display:flex;
+justify-content:center;
+gap:4px;
+margin:15px auto;
+background:var(--line);
+padding:4px;
+border-radius:12px;
+width:fit-content;
+}
+
+.lang button{
+padding:7px 24px;
+border:none;
+background:transparent;
+color:var(--text);
+font-size:15px;
+border-radius:9px;
+cursor:pointer;
+}
+
+.lang button.active{
+background:var(--card);
+box-shadow:0 1px 4px #0002;
+}
+
+.step{
+display:flex;
+align-items:flex-start;
+gap:14px;
+padding:15px 0;
+border-bottom:1px solid var(--line);
+}
+
+.step:last-of-type{
+border:none;
+}
+
+.number{
+display:flex;
+align-items:center;
+justify-content:center;
+background:#125791;
+color:white;
+font-weight:600;
+font-size:15px;
+width:30px;
+height:30px;
+border-radius:50%;
+flex-shrink:0;
+}
+
+.step strong{
+display:block;
+margin-bottom:4px;
+}
+
+.row{
+padding:12px 0;
+border-bottom:1px solid var(--line);
+}
+
+.row:last-child{
+border:none;
+}
+
+.row strong{
+display:block;
+margin-bottom:3px;
+}
+
+.time{
+background:rgba(18,87,145,.10);
+border-radius:15px;
+padding:18px;
+margin-top:16px;
+text-align:center;
+}
+
+.time strong{
+display:block;
+font-size:26px;
+color:var(--blue);
+margin-bottom:4px;
+}
+
+.warning{
+border-left:4px solid var(--red);
+}
+
+.warning h2{
+color:var(--red);
+}
+
+.safe{
+border-left:4px solid var(--green);
+}
+
+.safe h2{
+color:var(--green);
+}
+
+.secondary{
+color:var(--secondary);
+font-size:14px;
+}
+
+.center{
+text-align:center;
+}
+
+a{
+color:var(--blue);
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+.contact{
+display:inline-block;
+background:#125791;
+color:white;
+padding:12px 24px;
+border-radius:13px;
+font-weight:600;
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+font-size:14px;
+color:var(--secondary);
+padding:15px;
+}
+
+[hidden]{
+display:none!important;
+}
+
+@media(max-width:500px){
+.card{padding:18px}
+body{font-size:16px}
+h1{font-size:28px}
+h2{font-size:21px}
+}
+
+@media(prefers-color-scheme:dark){
+:root{
+--bg:#000000;
+--card:#1c1c1e;
+--text:#f2f2f7;
+--secondary:#aeaeb2;
+--blue:#64adff;
+--line:#38383a;
+--red:#ff6961;
+--green:#30d158;
+}
+}
+ul{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:8px}
+.lang button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.moods{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.mood{border-radius:15px;padding:16px;color:#fff}
+.mood strong{display:block;font-size:19px;margin-bottom:4px}
+.mood.red{background:#c7341f}
+.mood.green{background:#0d7a62}
+@media(max-width:420px){.moods{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+<div class="logo">
+<img src="./icon.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+<span class="fallback">WM</span>
+</div>
+<h1>WORLD MOOD</h1>
+<div class="lang" role="group" aria-label="Language / Язык">
+<button id="btn-en" type="button" onclick="setLang('en')">English</button>
+<button id="btn-ru" type="button" onclick="setLang('ru')">Русский</button>
+</div>
+</header>
+
+<!-- ENGLISH VERSION -->
+<main id="en" lang="en">
+<section class="card safe">
+<h2>Privacy Policy</h2>
+<p class="secondary">For the WORLD MOOD app and the website worldmood.uk. Last updated 26 December 2026.</p>
+<p><strong>WORLD MOOD does not know who you are.</strong> There are no accounts, and the app does not ask for your name, email or phone number. There are no ads, no analytics services and no tracking across other apps or sites. We do not sell data.</p>
+</section>
+<section class="card">
+<h2>What the app sends to our server</h2>
+<div class="row">
+<strong>A random ID</strong>
+The app creates it on your device. It is not your Apple Account and not an advertising ID.
+</div>
+<div class="row">
+<strong>Your country</strong>
+The one you confirm or pick from the list.
+</div>
+<div class="row">
+<strong>Your taps</strong>
+How many times you tapped red and green, sent in small batches, each with its own random number. The server adds the time it received them.
+</div>
+<p>We use this to count participants, show the statistics of each country, avoid counting the same taps twice and keep each device to one country.</p>
+</section>
+<section class="card">
+<h2>Location</h2>
+<p>If you allow it, the app uses your approximate location to suggest your country. Apple’s geocoding service turns the location into a country, under Apple’s own privacy policy. <strong>Our server never receives your location.</strong> You can refuse and pick the country from the list.</p>
+</section>
+<section class="card">
+<h2>What we store</h2>
+<ul>
+<li>In our database: a protected code made from your random ID (a hash; the ID itself is not stored), your country, when you chose it, and your batches of taps with their times. We keep these records for as long as WORLD MOOD runs, because the all-time statistics are built from them.</li>
+<li>A copy of the database is made every day. The last 14 copies are kept.</li>
+</ul>
+</section>
+<section class="card">
+<h2>IP addresses</h2>
+<p>As with any internet service, our server and its hosting provider receive your IP address when your device connects. <strong>We do not store it in the database or next to your taps.</strong></p>
+<p>When a new device chooses a country, the server keeps the IP address in memory for about an hour to stop automated voting. If a request fails, the server’s technical log may note the error together with the IP address; old log entries are deleted automatically.</p>
+</section>
+<section class="card">
+<h2>What stays on your device</h2>
+<ul>
+<li>The app keeps your random ID, your country and taps that are not sent yet. The ID is in the system Keychain and can remain there after you delete the app, so that reinstalling does not create a second participant.</li>
+<li>The website worldmood.uk sets no cookies. If you choose a language, your browser remembers it.</li>
+</ul>
+</section>
+<section class="card">
+<h2>What others can see</h2>
+<p>Only totals: taps, shares and the number of participants for each country. When a country has very few participants, its totals may reflect the taps of only a few people, but nothing shows who they are. A sharing card goes only where you send it.</p>
+<p>The data is on a server we rent from a hosting provider, which processes it for us. We share participants’ records with no one else, unless the law requires it.</p>
+</section>
+<section class="card">
+<h2>Your choices and rights</h2>
+<p>You can stop at any time by deleting the app, and you can turn off location in the iPhone settings.</p>
+<p>Depending on where you live, you may have the right to see, correct or delete your data, to object to its use, and to complain to a data protection authority. We hold nothing that tells us which record is yours, so we may be unable to find it from a name or an email address.</p>
+</section>
+<section class="card">
+<h2>This page and your messages</h2>
+<p>This page is hosted on GitHub Pages, and GitHub may log the IP addresses of its visitors under its own privacy policy. If you write to us, we receive your email address and use it only to reply.</p>
+</section>
+<section class="card">
+<h2>Changes</h2>
+<p>If the app starts to handle data differently, we will update this page and the date at the top.</p>
+</section>
+<section class="card center">
+<h2>Contact</h2>
+<p>Questions and requests about your data.</p>
+<a class="contact" href="mailto:EMAIL_HERE">Contact the Developer</a>
+<p class="secondary">EMAIL_HERE</p>
+</section>
+<footer>
+<a href="support.html?lang=en">Support</a>
+<p>© 2026 WORLD MOOD</p>
+</footer>
+</main>
+
+<!-- РУССКАЯ ВЕРСИЯ -->
+<main id="ru" lang="ru" hidden>
+<section class="card safe">
+<h2>Политика конфиденциальности</h2>
+<p class="secondary">Для приложения WORLD MOOD и сайта worldmood.uk. Обновлено 26 декабря 2026 года.</p>
+<p><strong>WORLD MOOD не знает, кто вы.</strong> Здесь нет аккаунтов, приложение не спрашивает имя, почту и телефон. Нет рекламы, сервисов аналитики и слежки в других приложениях и на других сайтах. Мы не продаём данные.</p>
+</section>
+<section class="card">
+<h2>Что приложение отправляет на наш сервер</h2>
+<div class="row">
+<strong>Случайный номер</strong>
+Его создаёт приложение на вашем устройстве. Это не аккаунт Apple и не рекламный идентификатор.
+</div>
+<div class="row">
+<strong>Страну</strong>
+Ту, которую вы подтверждаете или выбираете из списка.
+</div>
+<div class="row">
+<strong>Тапы</strong>
+Сколько раз нажата красная и зелёная кнопка. Они уходят небольшими пачками, у каждой свой случайный номер. Сервер добавляет время получения.
+</div>
+<p>Это нужно, чтобы считать участников, показывать статистику стран, не засчитывать одни и те же тапы дважды и закреплять за устройством одну страну.</p>
+</section>
+<section class="card">
+<h2>Геопозиция</h2>
+<p>С вашего разрешения приложение использует примерную геопозицию, чтобы предложить страну. Страну по ней определяет служба Apple по правилам самой Apple. <strong>Наш сервер геопозицию не получает.</strong> Можно отказаться и выбрать страну из списка.</p>
+</section>
+<section class="card">
+<h2>Что мы храним</h2>
+<ul>
+<li>В базе: защищённый код, полученный из случайного номера (хеш; сам номер не хранится), страну, время её выбора и пачки тапов с их временем. Эти записи хранятся, пока работает WORLD MOOD: из них складывается статистика за всё время.</li>
+<li>Копия базы делается каждый день. Хранятся последние 14 копий.</li>
+</ul>
+</section>
+<section class="card">
+<h2>IP-адреса</h2>
+<p>Как у любого интернет-сервиса, наш сервер и его хостинг получают IP-адрес, когда устройство подключается. <strong>В базу и к тапам мы его не записываем.</strong></p>
+<p>Когда страну выбирает новое устройство, сервер около часа держит IP-адрес в памяти, чтобы остановить автоматическое голосование. Если запрос не удался, ошибка может попасть в технический журнал вместе с IP-адресом; старые записи журнала удаляются автоматически.</p>
+</section>
+<section class="card">
+<h2>Что остаётся на устройстве</h2>
+<ul>
+<li>Приложение хранит случайный номер, страну и ещё не отправленные тапы. Номер лежит в системной Связке ключей и может остаться там после удаления приложения, чтобы повторная установка не создавала второго участника.</li>
+<li>Сайт worldmood.uk не ставит cookies. Если выбрать язык, браузер его запомнит.</li>
+</ul>
+</section>
+<section class="card">
+<h2>Что видят другие</h2>
+<p>Только итоги: тапы, доли и число участников по странам. Если участников в стране совсем мало, итоги могут отражать тапы всего нескольких человек, но кто они, не видно. Карточка «Поделиться» уходит только туда, куда вы её отправите.</p>
+<p>Данные лежат на сервере, который мы арендуем у хостинга; он обрабатывает их по нашему поручению. Больше записи участников мы никому не передаём, если этого не требует закон.</p>
+</section>
+<section class="card">
+<h2>Ваш выбор и права</h2>
+<p>Можно в любой момент перестать участвовать, удалив приложение, и выключить геопозицию в настройках iPhone.</p>
+<p>В зависимости от страны у вас может быть право увидеть, исправить или удалить свои данные, возразить против их использования и пожаловаться в орган по защите данных. У нас нет ничего, что показывает, какая запись ваша, поэтому найти её по имени или почте может быть невозможно.</p>
+</section>
+<section class="card">
+<h2>Эта страница и ваши письма</h2>
+<p>Страница размещена на GitHub Pages, и GitHub может записывать IP-адреса посетителей по своим правилам. Если вы нам напишете, мы получим ваш адрес почты и используем его только для ответа.</p>
+</section>
+<section class="card">
+<h2>Изменения</h2>
+<p>Если приложение начнёт обращаться с данными иначе, мы обновим эту страницу и дату вверху.</p>
+</section>
+<section class="card center">
+<h2>Связь</h2>
+<p>Вопросы и запросы о ваших данных.</p>
+<a class="contact" href="mailto:EMAIL_HERE">Связаться с разработчиком</a>
+<p class="secondary">EMAIL_HERE</p>
+</section>
+<footer>
+<a href="support.html?lang=ru">Поддержка</a>
+<p>© 2026 WORLD MOOD</p>
+</footer>
+</main>
+
+</div>
+
+<script>
+const titles={en:"WORLD MOOD — Privacy Policy",ru:"WORLD MOOD — Политика конфиденциальности"};
+function setLang(lang){
+    if(lang!=="ru")lang="en";
+    document.documentElement.lang=lang;
+    document.title=titles[lang];
+    for(const l of ["en","ru"]){
+        document.getElementById(l).hidden=l!==lang;
+        const b=document.getElementById("btn-"+l);
+        b.classList.toggle("active",l===lang);
+        b.setAttribute("aria-pressed",l===lang);
+    }
+}
+const selected=new URLSearchParams(location.search).get("lang");
+setLang(selected||(navigator.language.startsWith("ru")?"ru":"en"));
+</script>
+
+</body>
+</html>
