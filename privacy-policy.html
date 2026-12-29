@@ -288,14 +288,14 @@ li{margin-bottom:8px}
 <main id="en" lang="en">
 <section class="card safe">
 <h2>Privacy Policy</h2>
-<p class="secondary">For the WORLD MOOD app and the website worldmood.uk. Last updated 26 December 2026.</p>
+<p class="secondary">For the WORLD MOOD app on iPhone, iPad and Android, and the website worldmood.uk. Last updated 29 December 2026.</p>
 <p><strong>WORLD MOOD does not know who you are.</strong> There are no accounts, and the app does not ask for your name, email or phone number. There are no ads, no analytics services and no tracking across other apps or sites. We do not sell data.</p>
 </section>
 <section class="card">
 <h2>What the app sends to our server</h2>
 <div class="row">
 <strong>A random ID</strong>
-The app creates it on your device. It is not your Apple Account and not an advertising ID.
+On iPhone and iPad the app creates it itself. On Android it is a code (hash) made from the random number that Android gives this app on your device; that number itself never leaves the device. It is not your Apple or Google account and not an advertising ID.
 </div>
 <div class="row">
 <strong>Your country</strong>
@@ -305,17 +305,18 @@ The one you confirm or pick from the list.
 <strong>Your taps</strong>
 How many times you tapped red and green, sent in small batches, each with its own random number. The server adds the time it received them.
 </div>
-<p>We use this to count participants, show the statistics of each country, avoid counting the same taps twice and keep each device to one country.</p>
+<p>We use this to count participants, show the statistics of each country, show you your own number of taps, avoid counting the same taps twice and keep each device to one country.</p>
 </section>
 <section class="card">
 <h2>Location</h2>
-<p>If you allow it, the app uses your approximate location to suggest your country. Apple’s geocoding service turns the location into a country, under Apple’s own privacy policy. <strong>Our server never receives your location.</strong> You can refuse and pick the country from the list.</p>
+<p>If you allow it, the app uses your approximate location to suggest your country. On iPhone and iPad, Apple’s geocoding service turns the location into a country, under Apple’s own privacy policy. On Android, the app finds the country on the device itself, using the map inside the app. <strong>Our server never receives your location.</strong> You can refuse and pick the country from the list.</p>
 </section>
 <section class="card">
 <h2>What we store</h2>
 <ul>
 <li>In our database: a protected code made from your random ID (a hash; the ID itself is not stored), your country, when you chose it, and your batches of taps with their times. We keep these records for as long as WORLD MOOD runs, because the all-time statistics are built from them.</li>
 <li>A copy of the database is made every day. The last 14 copies are kept.</li>
+<li>The app and the website exchange data with our server over an encrypted connection (HTTPS).</li>
 </ul>
 </section>
 <section class="card">
@@ -326,7 +327,7 @@ How many times you tapped red and green, sent in small batches, each with its ow
 <section class="card">
 <h2>What stays on your device</h2>
 <ul>
-<li>The app keeps your random ID, your country and taps that are not sent yet. The ID is in the system Keychain and can remain there after you delete the app, so that reinstalling does not create a second participant.</li>
+<li>The app keeps your random ID, your country, the number of your own taps and taps that are not sent yet. Deleting the app removes them, except for the ID: on iPhone and iPad it is in the system Keychain and can remain there, and on Android the system gives the app the same number again. This way reinstalling does not create a second participant.</li>
 <li>The website worldmood.uk sets no cookies. If you choose a language, your browser remembers it.</li>
 </ul>
 </section>
@@ -337,7 +338,7 @@ How many times you tapped red and green, sent in small batches, each with its ow
 </section>
 <section class="card">
 <h2>Your choices and rights</h2>
-<p>You can stop at any time by deleting the app, and you can turn off location in the iPhone settings.</p>
+<p>You can stop at any time by deleting the app, and you can turn off location in the settings of your device.</p>
 <p>Depending on where you live, you may have the right to see, correct or delete your data, to object to its use, and to complain to a data protection authority. We hold nothing that tells us which record is yours, so we may be unable to find it from a name or an email address.</p>
 </section>
 <section class="card">
@@ -364,14 +365,14 @@ How many times you tapped red and green, sent in small batches, each with its ow
 <main id="ru" lang="ru" hidden>
 <section class="card safe">
 <h2>Политика конфиденциальности</h2>
-<p class="secondary">Для приложения WORLD MOOD и сайта worldmood.uk. Обновлено 26 декабря 2026 года.</p>
+<p class="secondary">Для приложения WORLD MOOD на iPhone, iPad и Android и сайта worldmood.uk. Обновлено 29 декабря 2026 года.</p>
 <p><strong>WORLD MOOD не знает, кто вы.</strong> Здесь нет аккаунтов, приложение не спрашивает имя, почту и телефон. Нет рекламы, сервисов аналитики и слежки в других приложениях и на других сайтах. Мы не продаём данные.</p>
 </section>
 <section class="card">
 <h2>Что приложение отправляет на наш сервер</h2>
 <div class="row">
 <strong>Случайный номер</strong>
-Его создаёт приложение на вашем устройстве. Это не аккаунт Apple и не рекламный идентификатор.
+На iPhone и iPad его создаёт само приложение. На Android это код (хеш) случайного номера, который Android выдаёт этому приложению на вашем устройстве; сам этот номер устройство не покидает. Это не аккаунт Apple или Google и не рекламный идентификатор.
 </div>
 <div class="row">
 <strong>Страну</strong>
@@ -381,17 +382,18 @@ How many times you tapped red and green, sent in small batches, each with its ow
 <strong>Тапы</strong>
 Сколько раз нажата красная и зелёная кнопка. Они уходят небольшими пачками, у каждой свой случайный номер. Сервер добавляет время получения.
 </div>
-<p>Это нужно, чтобы считать участников, показывать статистику стран, не засчитывать одни и те же тапы дважды и закреплять за устройством одну страну.</p>
+<p>Это нужно, чтобы считать участников, показывать статистику стран и число ваших собственных тапов, не засчитывать одни и те же тапы дважды и закреплять за устройством одну страну.</p>
 </section>
 <section class="card">
 <h2>Геопозиция</h2>
-<p>С вашего разрешения приложение использует примерную геопозицию, чтобы предложить страну. Страну по ней определяет служба Apple по правилам самой Apple. <strong>Наш сервер геопозицию не получает.</strong> Можно отказаться и выбрать страну из списка.</p>
+<p>С вашего разрешения приложение использует примерную геопозицию, чтобы предложить страну. На iPhone и iPad страну по ней определяет служба Apple по правилам самой Apple. На Android приложение определяет страну прямо на устройстве, по карте внутри приложения. <strong>Наш сервер геопозицию не получает.</strong> Можно отказаться и выбрать страну из списка.</p>
 </section>
 <section class="card">
 <h2>Что мы храним</h2>
 <ul>
 <li>В базе: защищённый код, полученный из случайного номера (хеш; сам номер не хранится), страну, время её выбора и пачки тапов с их временем. Эти записи хранятся, пока работает WORLD MOOD: из них складывается статистика за всё время.</li>
 <li>Копия базы делается каждый день. Хранятся последние 14 копий.</li>
+<li>Приложение и сайт обмениваются данными с сервером по зашифрованному соединению (HTTPS).</li>
 </ul>
 </section>
 <section class="card">
@@ -402,7 +404,7 @@ How many times you tapped red and green, sent in small batches, each with its ow
 <section class="card">
 <h2>Что остаётся на устройстве</h2>
 <ul>
-<li>Приложение хранит случайный номер, страну и ещё не отправленные тапы. Номер лежит в системной Связке ключей и может остаться там после удаления приложения, чтобы повторная установка не создавала второго участника.</li>
+<li>Приложение хранит случайный номер, страну, число ваших тапов и ещё не отправленные тапы. При удалении приложения они стираются, кроме случайного номера: на iPhone и iPad он лежит в системной Связке ключей и может там остаться, а на Android система снова выдаст приложению тот же номер. Так повторная установка не создаёт второго участника.</li>
 <li>Сайт worldmood.uk не ставит cookies. Если выбрать язык, браузер его запомнит.</li>
 </ul>
 </section>
@@ -413,7 +415,7 @@ How many times you tapped red and green, sent in small batches, each with its ow
 </section>
 <section class="card">
 <h2>Ваш выбор и права</h2>
-<p>Можно в любой момент перестать участвовать, удалив приложение, и выключить геопозицию в настройках iPhone.</p>
+<p>Можно в любой момент перестать участвовать, удалив приложение, и выключить геопозицию в настройках устройства.</p>
 <p>В зависимости от страны у вас может быть право увидеть, исправить или удалить свои данные, возразить против их использования и пожаловаться в орган по защите данных. У нас нет ничего, что показывает, какая запись ваша, поэтому найти её по имени или почте может быть невозможно.</p>
 </section>
 <section class="card">
